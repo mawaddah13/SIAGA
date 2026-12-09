@@ -1,12 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
+  experimental: {
+    serverActions: {
+      // (maks. 5 foto x 5 MB sekali unggah, ditambah isian formulir).
+      bodySizeLimit: "27mb",
     },
   },
 };
